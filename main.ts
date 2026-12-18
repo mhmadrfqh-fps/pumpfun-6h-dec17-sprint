@@ -14,7 +14,7 @@ const STOP = 0.08;
 const TRAIL = 0.12;
 const MAX_HOLD = 300;      // slots
 const TARGET_COINS = 22;    // guardrail: >=20 round trips
-const PROBE = 0.01;
+const PROBE = 0.01;         // guardrail probe buy SOL
 
 interface Trade { slot: number; buy: boolean; sol: number; user: string; price: number }
 interface Tape { created: number | null; trades: Trade[]; entries: number; lastExit: number }
